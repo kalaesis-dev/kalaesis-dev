@@ -1,29 +1,63 @@
-# Hi, I'm Andrés Kalaesis
+<h1 align="center">Hi, I'm Andrés Kalaesis 👋</h1>
 
-Industrial engineer (Universidad Adolfo Ibáñez) working where data, AI and sales meet. I like building things end to end: the pipeline that finds the customer, the system that serves them, and the numbers that say whether it works.
+<p align="center">
+  <b>Industrial engineer working where data, AI and sales meet.</b><br>
+  I build things end to end: the pipeline that finds the customer, the system that serves them, and the numbers that say whether it works.
+</p>
 
-Based in Chile · Chilean and Greek citizen · Spanish (native) and English
+<p align="center">
+  <a href="https://www.linkedin.com/in/akalaesis/"><img src="https://img.shields.io/badge/LinkedIn-akalaesis-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Based_in-Chile-555?style=flat" alt="Based in Chile">
+  <img src="https://img.shields.io/badge/Citizenship-Chile_%C2%B7_Greece_(EU)-555?style=flat" alt="Chilean and Greek citizen">
+  <img src="https://img.shields.io/badge/Languages-Spanish_%C2%B7_English-555?style=flat" alt="Spanish and English">
+</p>
 
-## Experience
+---
 
-- **Elix Strategy** · Technical consulting: AI/ML systems built with Python and Elasticsearch.
-- **KPMG** · Operational risk.
-- **Huawei** · Project management for solar energy projects.
-- **Rendering** · Head of Sales: sourced used cooking oil from restaurants, hotels and industry through cold visits and calls.
+### 🚀 Featured work
 
-## What I'm building
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/kalaesis-dev/rizzado-case-study">Rizzado</a></h4>
+      A full product I designed, built and run alone: a hair-routine app for curly hair in Latin America.<br><br>
+      <b>Cloudflare · Supabase · Gemini · RAG</b><br>
+      1,200+ commits · 170 test files · its own evaluation set for the AI scanner
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/kalaesis-dev/smb-lead-scoring">SMB lead scoring</a></h4>
+      The prospecting pipeline I use to sell websites to small businesses: audits each business's web presence and ranks who to call first.<br><br>
+      <b>Python · standard library only</b><br>
+      Transparent scoring formula · offline tests
+    </td>
+  </tr>
+</table>
 
-| Project | What it shows |
+### 💼 Experience
+
+| | |
 |---|---|
-| [**Rizzado**](https://github.com/kalaesis-dev/rizzado-case-study) | A full product I designed and run: hair-routine app for curly hair in Latin America, on Cloudflare + Supabase + Gemini, with its own evaluation set and 170 test files. |
-| [**SMB lead scoring**](https://github.com/kalaesis-dev/smb-lead-scoring) | The prospecting pipeline I use to sell websites to small businesses: audits each business's web presence and ranks who to call first. |
+| **Elix Strategy** | Technical consulting: AI/ML systems built with Python and Elasticsearch |
+| **KPMG** | Operational risk |
+| **Huawei** | Project management for solar energy projects |
+| **Rendering** | Head of Sales: sourced used cooking oil from restaurants, hotels and industry through cold visits and calls |
 
-## Tools
+**Education:** Industrial Engineering, Universidad Adolfo Ibáñez
 
-Python · JavaScript / Node · Elasticsearch · Cloudflare (Pages, Workers, KV, Vectorize, Workers AI) · Supabase · Gemini API · Next.js · Claude Code and Codex CLI in daily work
+### 🛠️ Tools
 
-## Contact
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
 
-[LinkedIn](https://www.linkedin.com/in/akalaesis/)
+I work daily with AI coding agents (Claude Code and Codex CLI), with tests and evaluation sets to keep their output honest.
 
-*Hablo español nativo: si prefieres conversar en español, escríbeme.*
+---
+
+<p align="center"><i>Hablo español nativo: si prefieres conversar en español, escríbeme.</i></p>
