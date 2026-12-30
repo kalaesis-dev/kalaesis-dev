@@ -18,6 +18,14 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h4><a href="https://colchoneta.cl">Colchoneta</a></h4>
+      Gym management software for Chile that I designed, built and run: plans and billing, class booking, attendance, electronic receipts for the Chilean tax authority (through OpenFactura), and a website and member portal for each gym.<br><br>
+      <b>Next.js · TypeScript · PostgreSQL · Cloudflare Workers</b><br>
+      Multi-tenant · 511 automated tests · live at <a href="https://colchoneta.cl">colchoneta.cl</a> (private code)
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/kalaesis-dev/rizzado-case-study">Rizzado</a></h4>
       A full product I designed, built and run alone: a hair-routine app for curly hair in Latin America.<br><br>
@@ -37,6 +45,7 @@
 
 | | |
 |---|---|
+| **Filotimo** | Founder: software products and websites for small businesses in Chile, including Colchoneta |
 | **Elix Strategy** | Technical consulting: AI/ML systems built with Python and Elasticsearch |
 | **KPMG** | Operational risk |
 | **Huawei** | Project management for solar energy projects |
@@ -47,9 +56,11 @@
 ### 🛠️ Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white)
